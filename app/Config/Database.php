@@ -26,10 +26,10 @@ class Database extends Config
      */
     public array $default = [
         'DSN'          => '',
-        'hostname'     => 'localhost',
-        'username'     => 'admin',
-        'password'     => 'pointofsale',
-        'database'     => 'ospos',
+        'hostname'     => 'mysql-ospos.alwaysdata.net',
+        'username'     => 'ospos',
+        'password'     => 'A9211420a',
+        'database'     => 'ospos_id',
         'DBDriver'     => 'MySQLi',
         'DBPrefix'     => 'ospos_',
         'pConnect'     => false,
@@ -88,10 +88,10 @@ class Database extends Config
      */
     public $development = [
         'DSN'          => '',
-        'hostname'     => 'localhost',
-        'username'     => 'admin',
-        'password'     => 'pointofsale',
-        'database'     => 'ospos',
+        'hostname'     => 'mysql-ospos.alwaysdata.net',
+        'username'     => 'ospos',
+        'password'     => 'A9211420a',
+        'database'     => 'ospos_id',
         'DBDriver'     => 'MySQLi',
         'DBPrefix'     => 'ospos_',
         'pConnect'     => false,
